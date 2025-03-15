@@ -19,7 +19,7 @@
 <p style="text-align: justify;">Glass sex toys offer a level of firmness that is unmatched by other materials like silicone or rubber. ONNA pleasure wands provide precise stimulation to sensitive areas, including the G-spot and P-spot, ensuring deeper and more satisfying orgasms.</p>
 <ul style="margin-top: 0in; text-align: justify;" type="disc">
 <li class="MsoNormal" style="mso-list: l3 level1 lfo2; tab-stops: list .5in;">The solid structure allows for greater control over pressure and movement.</li>
-<li class="MsoNormal" style="mso-list: l3 level1 lfo2; tab-stops: list .5in;">Unlike softer materials, glass does not bend or absorb vibrations, ensuring more direct and intense pleasure.</li>
+<li class="MsoNormal" style="mso-list: l3 level1 lfo2; tab-stops: list .5in;">Unlike softer materials, glass does not bend or absorb, ensuring more direct and intense pleasure.</li>
 </ul>
 <p style="text-align: justify;">For those who crave pinpoint stimulation, glass wands are a game-changer in enhancing sexual pleasure.</p>
 <p style="text-align: justify;"></p>
